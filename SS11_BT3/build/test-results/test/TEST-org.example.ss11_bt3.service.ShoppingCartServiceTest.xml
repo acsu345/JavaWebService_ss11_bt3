@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.example.ss11_bt3.service.ShoppingCartServiceTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-05-27T01:57:45.397Z" hostname="LAPTOP-AF0V7FTO" time="2.941">
+  <properties/>
+  <testcase name="Cập nhật số lượng thất bại do số lượng không dương" classname="org.example.ss11_bt3.service.ShoppingCartServiceTest" time="2.545"/>
+  <testcase name="Thêm sản phẩm thất bại do không đủ tồn kho" classname="org.example.ss11_bt3.service.ShoppingCartServiceTest" time="0.17"/>
+  <testcase name="Cập nhật số lượng sản phẩm khi sản phẩm đã bị xóa khỏi hệ thống" classname="org.example.ss11_bt3.service.ShoppingCartServiceTest" time="0.033"/>
+  <testcase name="Tự động tạo giỏ hàng mới khi thêm sản phẩm cho người dùng chưa có giỏ" classname="org.example.ss11_bt3.service.ShoppingCartServiceTest" time="0.022"/>
+  <testcase name="Cập nhật số lượng sản phẩm trong giỏ hàng thành công" classname="org.example.ss11_bt3.service.ShoppingCartServiceTest" time="0.022"/>
+  <testcase name="Thêm sản phẩm mới vào giỏ hàng thành công" classname="org.example.ss11_bt3.service.ShoppingCartServiceTest" time="0.021"/>
+  <testcase name="Xóa sản phẩm khỏi giỏ hàng thành công" classname="org.example.ss11_bt3.service.ShoppingCartServiceTest" time="0.015"/>
+  <testcase name="Tăng số lượng khi thêm sản phẩm đã có trong giỏ hàng" classname="org.example.ss11_bt3.service.ShoppingCartServiceTest" time="0.019"/>
+  <testcase name="Xóa sản phẩm khỏi giỏ hàng khi sản phẩm không còn tồn tại trong hệ thống" classname="org.example.ss11_bt3.service.ShoppingCartServiceTest" time="0.009"/>
+  <testcase name="Cập nhật vượt quá tồn kho mới (do người khác đã mua bớt)" classname="org.example.ss11_bt3.service.ShoppingCartServiceTest" time="0.016"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\phuch\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.17.8\f09415827a71be7ed621c7bd02550678f28bc81c\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>
